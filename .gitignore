@@ -1,0 +1,15 @@
+# .gitignore — merge with the existing file
+# Local environment configuration
+.env
+.env.local
+.env.*
+!.env.example
+
+# Local signing-key material
+/secrets/
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
